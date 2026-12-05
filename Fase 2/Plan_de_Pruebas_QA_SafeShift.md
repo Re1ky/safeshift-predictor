@@ -37,12 +37,7 @@ El plan de aseguramiento de calidad (QA) de **SafeShift Predictor** certifica el
 
 ---
 
-## 3. Evidencias Visuales de Ejecución (QA y Métricas ML)
-
-### 3.1. Evidencia CP-U04: Validación Unitaria de Umbral Crítico en Consola
-Ejecución directa del micro-script `src/ml/predecir_turno.py` con parámetros de sobrecarga severa (`56` horas semanales, `4` turnos nocturnos consecutivos y `8` horas de descanso):
-
-![Evidencia Pruebas Unitarias](./cp_unitarias.png)
+## 3. Evidencia Visual de Ejecución (QA y Métricas ML)
 
 ### 3.2. Evidencia CP-U05: Matriz de Confusión, Recall y Exactitud del Clasificador
 Ejecución del módulo de evaluación `src/ml/evaluar_modelo.py` sobre el dataset sintético verificando una precisión superior al 80% y la ausencia de falsos negativos en la clase `CRÍTICO`:
